@@ -62,6 +62,18 @@
   .ex figure{display:flex;flex-direction:column}
   .ex figcaption{order:-1;padding:12px 16px;color:var(--muted);font-size:15px;border-bottom:1px solid var(--line)}
   .tag{display:inline-block;background:var(--soft);color:var(--navy);font-weight:600;font-size:12px;letter-spacing:.4px;text-transform:uppercase;border-radius:4px;padding:2px 8px;margin-right:8px}
+  .vt{text-align:center}
+  .vt input{position:absolute;opacity:0;pointer-events:none}
+  .vt label{display:inline-block;padding:10px 20px;border:1px solid var(--navy);color:var(--navy);font-weight:600;font-size:15px;cursor:pointer;background:#fff;margin:0 -3px 28px}
+  .vt label[for=vt-client]{border-radius:8px 0 0 8px}
+  .vt label[for=vt-company]{border-radius:0 8px 8px 0}
+  #vt-client:checked+label,#vt-company:checked+label{background:var(--navy);color:#fff}
+  .vt input:focus-visible+label{outline:3px solid var(--teal);outline-offset:2px}
+  .vt .ex{text-align:left}
+  .ex-company{display:none!important}
+  #vt-company:checked~.ex-company{display:grid!important}
+  #vt-company:checked~.ex-client{display:none!important}
+  @media (max-width:720px){.vt label{padding:9px 12px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -77,7 +89,7 @@
   <div class="hero">
     <h1>CoachBank strengthens partnerships, one company at a time.</h1>
     <p>The neutral, trusted bank for coaching sessions. CoachBank turns coaching conversations into clear summaries for leaders and coaches, and into anonymous themes and patterns for the companies that sponsor them.</p>
-    <a class="btn" href="#contact">Talk to us</a>
+    <a class="btn" href="#contact">Talk with us</a>
   </div>
 
   <section id="how">
@@ -93,23 +105,29 @@
   <section id="examples">
     <h2>See it in action</h2>
     <p class="sub">Each coaching firm keeps its own look. CoachBank does the work behind it.</p>
-    <div class="ex">
+    <div class="vt" role="tablist" aria-label="Choose a view">
+      <input type="radio" name="vt" id="vt-client" checked><label for="vt-client">Client view</label>
+      <input type="radio" name="vt" id="vt-company"><label for="vt-company">Enterprise view</label>
+      <div class="ex ex-client">
       <figure>
         <a href="example-summary.jpg" title="Open the full-size picture"><img src="example-summary.jpg" width="1600" height="984" alt="Example only: a client's session summary in a coaching firm's own website look"></a>
         <figcaption><span class="tag">Example only</span>Client view: a session summary, in the coaching firm's own website look. Made-up client.</figcaption>
       </figure>
       <figure>
-        <a href="example-ledger.jpg" title="Open the full-size picture"><img src="example-ledger.jpg" width="1600" height="1493" alt="Example only: the Leadership Ledger for a made-up company, Testco"></a>
-        <figcaption><span class="tag">Example only</span>Sponsoring company view: the Leadership Ledger, in the coaching firm's own look. Made-up company, Testco.</figcaption>
-      </figure>
-      <figure>
         <a href="example-summary-2.jpg" title="Open the full-size picture"><img src="example-summary-2.jpg" width="1600" height="697" alt="Example only: a coach's page for a made-up client at Testco"></a>
         <figcaption><span class="tag">Example only</span>Client view: a session summary in a second coaching firm's look. Made-up client at Testco.</figcaption>
       </figure>
+      </div>
+      <div class="ex ex-company">
+      <figure>
+        <a href="example-ledger.jpg" title="Open the full-size picture"><img src="example-ledger.jpg" width="1600" height="1493" alt="Example only: the Leadership Ledger for a made-up company, Testco"></a>
+        <figcaption><span class="tag">Example only</span>Enterprise view: the Leadership Ledger, in the coaching firm's own look. Made-up company, Testco.</figcaption>
+      </figure>
       <figure>
         <a href="example-ledger-2.jpg" title="Open the full-size picture"><img src="example-ledger-2.jpg" width="1600" height="1104" alt="Example only: the Leadership Ledger for Testco in a second coaching firm's look"></a>
-        <figcaption><span class="tag">Example only</span>Sponsoring company view: the Leadership Ledger, in a second coaching firm's look. Made-up company, Testco.</figcaption>
+        <figcaption><span class="tag">Example only</span>Enterprise view: the Leadership Ledger, in a second coaching firm's look. Made-up company, Testco.</figcaption>
       </figure>
+      </div>
     </div>
   </section>
 

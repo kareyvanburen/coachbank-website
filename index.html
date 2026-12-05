@@ -79,6 +79,12 @@
   .exbreak{display:flex;align-items:center;gap:16px;margin:48px 0 10px}
   .exbreak::after{content:"";flex:1;height:3px;background:var(--navy);border-radius:2px}
   .exbreak span{font-weight:700;color:var(--navy);font-size:18px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:0 0 32px}
+  .stats div{text-align:center;padding:22px 12px;border-radius:10px;background:var(--navy);color:#fff}
+  .stats b{display:block;font-size:30px;line-height:1.2;margin-bottom:6px}
+  .stats span{font-size:15px;opacity:.9}
+  @media (max-width:720px){.stats{grid-template-columns:1fr}.stats b{font-size:26px}}
+  #examples{padding-top:0}
 </style>
 </head>
 <body>
@@ -93,17 +99,22 @@
 
   <div class="hero">
     <h1>CoachBank strengthens partnerships, one company at a time.</h1>
-    <p>The neutral, trusted bank for coaching sessions. CoachBank turns coaching conversations into clear summaries for leaders and coaches, and into anonymous themes and patterns for the companies that sponsor them.</p>
+    <p>Coaching is a major investment. CoachBank shows companies, through anonymous themes and patterns, where their leaders are growing and where they are stuck.</p>
     <a class="btn" href="#contact">Talk with us</a>
   </div>
 
-  <section id="how">
-    <h2>One place for coaching, built for three partners</h2>
-    <p class="sub">Coaches, coaching firms and sponsoring companies work from the same trusted record, each seeing only what is theirs to see.</p>
+  <section id="value">
+    <h2>See what your coaching is building</h2>
+    <p class="sub">Coaching changes leaders. CoachBank makes that change visible, quarter after quarter, so everyone who invests in it can see it and build on it.</p>
+    <div class="stats">
+      <div><b>11</b><span>leadership measures, tracked every quarter</span></div>
+      <div><b>Board-ready</b><span>reports for the CPO, CFO, CEO and Board</span></div>
+      <div><b>Never a name</b><span>groups only, never one leader</span></div>
+    </div>
     <div class="cards">
-      <div class="card"><h3>For coaches</h3><p>A summary of every session, ready to send to your client, with less note taking and more time for coaching.</p></div>
-      <div class="card"><h3>For coaching firms</h3><p>A clear view of your practice across coaches and companies, with reports that show the value of your work.</p></div>
-      <div class="card"><h3>For sponsoring companies</h3><p>Board-ready insight into whether coaching is building leaders and bench strength, through themes, patterns and change over time.</p></div>
+      <div class="card"><h3>For sponsoring companies</h3><p>Know whether your coaching investment is building leaders and deepening your bench. See where leaders are growing and where they are stuck, then act on it, with figures your Board can follow and an ISO 30414 link for every measure.</p></div>
+      <div class="card"><h3>For coaching firms</h3><p>Show your clients the change your coaching creates, in reports that carry your own look. Turn every quarter into a conversation about what to do next, and strengthen the partnership with every company you serve.</p></div>
+      <div class="card"><h3>For coaches and their clients</h3><p>Every session ends with a clear summary of what was agreed, so clients follow through and coaches walk into the next session ready. Less note taking, more coaching.</p></div>
     </div>
   </section>
 
@@ -151,9 +162,19 @@
     </div>
   </section>
 
+  <section id="how">
+    <h2>One place for coaching, built for three partners</h2>
+    <p class="sub">Coaches, coaching firms and sponsoring companies work from the same trusted record, each seeing only what is theirs to see.</p>
+    <div class="cards">
+      <div class="card"><h3>For coaches</h3><p>A summary of every session, ready to send to your client, with less note taking and more time for coaching.</p></div>
+      <div class="card"><h3>For coaching firms</h3><p>A clear view of your practice across coaches and companies, with reports that show the value of your work.</p></div>
+      <div class="card"><h3>For sponsoring companies</h3><p>Board-ready insight into whether coaching is building leaders and bench strength, through themes, patterns and change over time.</p></div>
+    </div>
+  </section>
+
   <section id="contact" class="contact">
-    <h2>Let's talk</h2>
-    <p class="sub">Coaching firms and companies interested in CoachBank are welcome to get in touch.</p>
+    <h2>Ready to see what your coaching is building?</h2>
+    <p class="sub">Coaching firms and sponsoring companies: let's talk about what CoachBank can show you.</p>
     <a href="mailto:admin@businesscoachbank.com">admin@businesscoachbank.com</a>
   </section>
 

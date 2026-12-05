@@ -105,6 +105,8 @@
   .watch{padding-bottom:0}
   .watch h2{margin-bottom:20px}
   .watch video{display:block;width:100%;max-width:880px;height:auto;margin:0 auto;border:1px solid var(--line);border-top:5px solid var(--navy);border-radius:10px;background:#fafaf7}
+  nav a{display:inline-block;padding:6px 10px;margin-left:12px;border:2px solid transparent;border-radius:8px}
+  nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
 </style>
 </head>
 <body>
@@ -126,7 +128,7 @@
 
   <section id="watch" class="watch">
     <h2>See CoachBank in 30 seconds</h2>
-    <video controls playsinline preload="metadata" poster="coachbank-30s-poster.jpg" width="1920" height="1080">
+    <video controls playsinline preload="auto" poster="coachbank-30s-poster.jpg" width="1920" height="1080">
       <source src="coachbank-30s.mp4" type="video/mp4">
     </video>
   </section>
@@ -155,24 +157,24 @@
       <div class="ex ex-client">
       <div class="exnum">Example 1</div>
       <figure>
-        <div class="shot"><a href="example-summary.jpg" title="Open the full-size picture"><img src="example-summary.jpg" width="1600" height="984" alt="Example only: a client's session summary in a coaching firm's own website look"></a><a class="hot" href="mailto:admin@businesscoachbank.com?subject=I%27d%20like%20to%20talk%20with%20CoachBank&amp;body=Hello%20CoachBank%2C%0A%0AI%27d%20like%20to%20talk%20about%20what%20CoachBank%20could%20do%20for%20us.%0A%0AMy%20name%3A%0AMy%20role%3A%0AOrganization%3A%0AI%20am%20with%20a%20%28coaching%20firm%20/%20sponsoring%20company%20/%20I%20am%20a%20coach%29%3A%0ANumber%20of%20leaders%20in%20coaching%20%28approximate%29%3A%0ABest%20time%20and%20way%20to%20reach%20me%3A%0A%0AThank%20you" title="Contact CoachBank by email" aria-label="Contact CoachBank by email" style="left:82.25%;top:1.63%;width:13.50%;height:6.91%"></a></div>
+        <div class="shot"><img src="example-summary.jpg" width="1600" height="984" alt="Example only: a client's session summary in a coaching firm's own website look"><a class="hot" href="mailto:admin@businesscoachbank.com?subject=I%27d%20like%20to%20talk%20with%20CoachBank&amp;body=Hello%20CoachBank%2C%0A%0AI%27d%20like%20to%20talk%20about%20what%20CoachBank%20could%20do%20for%20us.%0A%0AMy%20name%3A%0AMy%20role%3A%0AOrganization%3A%0AI%20am%20with%20a%20%28coaching%20firm%20/%20sponsoring%20company%20/%20I%20am%20a%20coach%29%3A%0ANumber%20of%20leaders%20in%20coaching%20%28approximate%29%3A%0ABest%20time%20and%20way%20to%20reach%20me%3A%0A%0AThank%20you" title="Contact CoachBank by email" aria-label="Contact CoachBank by email" style="left:82.25%;top:1.63%;width:13.50%;height:6.91%"></a></div>
         <figcaption><span class="tag">Example only</span>Client view: a session summary, in the coaching firm's own website look. Made-up client.</figcaption>
       </figure>
       <div class="exbreak"><span>Example 2</span></div>
       <figure>
-        <div class="shot"><a href="example-summary-2.jpg" title="Open the full-size picture"><img src="example-summary-2.jpg" width="1600" height="697" alt="Example only: a coach's page for a made-up client at Testco"></a><a class="hot" href="mailto:admin@businesscoachbank.com?subject=I%27d%20like%20to%20talk%20with%20CoachBank&amp;body=Hello%20CoachBank%2C%0A%0AI%27d%20like%20to%20talk%20about%20what%20CoachBank%20could%20do%20for%20us.%0A%0AMy%20name%3A%0AMy%20role%3A%0AOrganization%3A%0AI%20am%20with%20a%20%28coaching%20firm%20/%20sponsoring%20company%20/%20I%20am%20a%20coach%29%3A%0ANumber%20of%20leaders%20in%20coaching%20%28approximate%29%3A%0ABest%20time%20and%20way%20to%20reach%20me%3A%0A%0AThank%20you" title="Contact CoachBank by email" aria-label="Contact CoachBank by email" style="left:84.75%;top:2.58%;width:10.75%;height:8.61%"></a></div>
+        <div class="shot"><img src="example-summary-2.jpg" width="1600" height="697" alt="Example only: a coach's page for a made-up client at Testco"><a class="hot" href="mailto:admin@businesscoachbank.com?subject=I%27d%20like%20to%20talk%20with%20CoachBank&amp;body=Hello%20CoachBank%2C%0A%0AI%27d%20like%20to%20talk%20about%20what%20CoachBank%20could%20do%20for%20us.%0A%0AMy%20name%3A%0AMy%20role%3A%0AOrganization%3A%0AI%20am%20with%20a%20%28coaching%20firm%20/%20sponsoring%20company%20/%20I%20am%20a%20coach%29%3A%0ANumber%20of%20leaders%20in%20coaching%20%28approximate%29%3A%0ABest%20time%20and%20way%20to%20reach%20me%3A%0A%0AThank%20you" title="Contact CoachBank by email" aria-label="Contact CoachBank by email" style="left:84.75%;top:2.58%;width:10.75%;height:8.61%"></a></div>
         <figcaption><span class="tag">Example only</span>Client view: a session summary in a second coaching firm's look. Made-up client at Testco.</figcaption>
       </figure>
       </div>
       <div class="ex ex-company">
       <div class="exnum">Example 1</div>
       <figure>
-        <div class="shot"><a href="example-ledger.jpg" title="Open the full-size picture"><img src="example-ledger.jpg" width="1600" height="1493" alt="Example only: the Leadership Ledger for a made-up company, Testco"></a><a class="hot" href="mailto:admin@businesscoachbank.com?subject=I%27d%20like%20to%20talk%20with%20CoachBank&amp;body=Hello%20CoachBank%2C%0A%0AI%27d%20like%20to%20talk%20about%20what%20CoachBank%20could%20do%20for%20us.%0A%0AMy%20name%3A%0AMy%20role%3A%0AOrganization%3A%0AI%20am%20with%20a%20%28coaching%20firm%20/%20sponsoring%20company%20/%20I%20am%20a%20coach%29%3A%0ANumber%20of%20leaders%20in%20coaching%20%28approximate%29%3A%0ABest%20time%20and%20way%20to%20reach%20me%3A%0A%0AThank%20you" title="Contact CoachBank by email" aria-label="Contact CoachBank by email" style="left:84.75%;top:0.94%;width:10.62%;height:3.75%"></a></div>
+        <div class="shot"><img src="example-ledger.jpg" width="1600" height="1493" alt="Example only: the Leadership Ledger for a made-up company, Testco"><a class="hot" href="mailto:admin@businesscoachbank.com?subject=I%27d%20like%20to%20talk%20with%20CoachBank&amp;body=Hello%20CoachBank%2C%0A%0AI%27d%20like%20to%20talk%20about%20what%20CoachBank%20could%20do%20for%20us.%0A%0AMy%20name%3A%0AMy%20role%3A%0AOrganization%3A%0AI%20am%20with%20a%20%28coaching%20firm%20/%20sponsoring%20company%20/%20I%20am%20a%20coach%29%3A%0ANumber%20of%20leaders%20in%20coaching%20%28approximate%29%3A%0ABest%20time%20and%20way%20to%20reach%20me%3A%0A%0AThank%20you" title="Contact CoachBank by email" aria-label="Contact CoachBank by email" style="left:84.75%;top:0.94%;width:10.62%;height:3.75%"></a></div>
         <figcaption><span class="tag">Example only</span>Enterprise view: the Leadership Ledger, in the coaching firm's own look. Made-up company, Testco.</figcaption>
       </figure>
       <div class="exbreak"><span>Example 2</span></div>
       <figure>
-        <div class="shot"><a href="example-ledger-2.jpg" title="Open the full-size picture"><img src="example-ledger-2.jpg" width="1600" height="1104" alt="Example only: the Leadership Ledger for Testco in a second coaching firm's look"></a><a class="hot" href="mailto:admin@businesscoachbank.com?subject=I%27d%20like%20to%20talk%20with%20CoachBank&amp;body=Hello%20CoachBank%2C%0A%0AI%27d%20like%20to%20talk%20about%20what%20CoachBank%20could%20do%20for%20us.%0A%0AMy%20name%3A%0AMy%20role%3A%0AOrganization%3A%0AI%20am%20with%20a%20%28coaching%20firm%20/%20sponsoring%20company%20/%20I%20am%20a%20coach%29%3A%0ANumber%20of%20leaders%20in%20coaching%20%28approximate%29%3A%0ABest%20time%20and%20way%20to%20reach%20me%3A%0A%0AThank%20you" title="Contact CoachBank by email" aria-label="Contact CoachBank by email" style="left:84.75%;top:1.81%;width:10.62%;height:5.25%"></a></div>
+        <div class="shot"><img src="example-ledger-2.jpg" width="1600" height="1104" alt="Example only: the Leadership Ledger for Testco in a second coaching firm's look"><a class="hot" href="mailto:admin@businesscoachbank.com?subject=I%27d%20like%20to%20talk%20with%20CoachBank&amp;body=Hello%20CoachBank%2C%0A%0AI%27d%20like%20to%20talk%20about%20what%20CoachBank%20could%20do%20for%20us.%0A%0AMy%20name%3A%0AMy%20role%3A%0AOrganization%3A%0AI%20am%20with%20a%20%28coaching%20firm%20/%20sponsoring%20company%20/%20I%20am%20a%20coach%29%3A%0ANumber%20of%20leaders%20in%20coaching%20%28approximate%29%3A%0ABest%20time%20and%20way%20to%20reach%20me%3A%0A%0AThank%20you" title="Contact CoachBank by email" aria-label="Contact CoachBank by email" style="left:84.75%;top:1.81%;width:10.62%;height:5.25%"></a></div>
         <figcaption><span class="tag">Example only</span>Enterprise view: the Leadership Ledger, in a second coaching firm's look. Made-up company, Testco.</figcaption>
       </figure>
       </div>

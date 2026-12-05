@@ -107,6 +107,10 @@
   .watch video{display:block;width:100%;max-width:880px;height:auto;margin:0 auto;border:1px solid var(--line);border-top:5px solid var(--navy);border-radius:10px;background:#fafaf7}
   nav a{display:inline-block;padding:6px 10px;margin-left:12px;border:2px solid transparent;border-radius:8px}
   nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
+  .btn,.contact a.hlink,.contact a.mail{outline:2px solid transparent;outline-offset:4px;border-radius:8px}
+  .btn:hover,.btn:focus-visible{outline-color:#5fb8b0}
+  .contact a.hlink:hover,.contact a.hlink:focus-visible,.contact a.mail:hover,.contact a.mail:focus-visible{outline-color:var(--teal)}
+  .contact a.mail{display:inline-block;padding:4px 8px}
 </style>
 </head>
 <body>
@@ -127,7 +131,7 @@
   </div>
 
   <section id="watch" class="watch">
-    <h2>See CoachBank in 30 seconds</h2>
+    <h2>CoachBank in 30 seconds</h2>
     <video controls playsinline preload="auto" poster="coachbank-30s-poster.jpg" width="1920" height="1080">
       <source src="coachbank-30s.mp4" type="video/mp4">
     </video>
@@ -205,7 +209,7 @@
   <section id="contact" class="contact">
     <h2><a class="hlink" href="mailto:admin@businesscoachbank.com?subject=I%27d%20like%20to%20talk%20with%20CoachBank&amp;body=Hello%20CoachBank%2C%0A%0AI%27d%20like%20to%20talk%20about%20what%20CoachBank%20could%20do%20for%20us.%0A%0AMy%20name%3A%0AMy%20role%3A%0AOrganization%3A%0AI%20am%20with%20a%20%28coaching%20firm%20/%20sponsoring%20company%20/%20I%20am%20a%20coach%29%3A%0ANumber%20of%20leaders%20in%20coaching%20%28approximate%29%3A%0ABest%20time%20and%20way%20to%20reach%20me%3A%0A%0AThank%20you"><span class="hl">Get ready to ‘really’ see what coaching does in your company!</span></a></h2>
     <p class="sub">Coaching firms and sponsoring companies: let's talk about what CoachBank can show&nbsp;you.</p>
-    <a href="mailto:admin@businesscoachbank.com?subject=I%27d%20like%20to%20talk%20with%20CoachBank&amp;body=Hello%20CoachBank%2C%0A%0AI%27d%20like%20to%20talk%20about%20what%20CoachBank%20could%20do%20for%20us.%0A%0AMy%20name%3A%0AMy%20role%3A%0AOrganization%3A%0AI%20am%20with%20a%20%28coaching%20firm%20/%20sponsoring%20company%20/%20I%20am%20a%20coach%29%3A%0ANumber%20of%20leaders%20in%20coaching%20%28approximate%29%3A%0ABest%20time%20and%20way%20to%20reach%20me%3A%0A%0AThank%20you">admin@businesscoachbank.com</a>
+    <a class="mail" href="mailto:admin@businesscoachbank.com?subject=I%27d%20like%20to%20talk%20with%20CoachBank&amp;body=Hello%20CoachBank%2C%0A%0AI%27d%20like%20to%20talk%20about%20what%20CoachBank%20could%20do%20for%20us.%0A%0AMy%20name%3A%0AMy%20role%3A%0AOrganization%3A%0AI%20am%20with%20a%20%28coaching%20firm%20/%20sponsoring%20company%20/%20I%20am%20a%20coach%29%3A%0ANumber%20of%20leaders%20in%20coaching%20%28approximate%29%3A%0ABest%20time%20and%20way%20to%20reach%20me%3A%0A%0AThank%20you">admin@businesscoachbank.com</a>
   </section>
 
   <div class="pby" aria-label="Powered by CoachBank">Powered by <span class="cbt"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#cbmark" x="3" y="2" width="18" height="20"/></svg></span><b>CoachBank</b></div>
